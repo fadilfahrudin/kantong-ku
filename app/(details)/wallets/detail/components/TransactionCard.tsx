@@ -2,7 +2,6 @@ import { TransactionIcon } from "@/components/ui/TransactionIcon";
 import { DetailedTransaction } from "@/types/transaction.type";
 import { dayjs } from "@/utils/dayjs";
 import { cn } from "cn";
-import { BusFront, Ellipsis, Film, Globe, HandCoins, Landmark, UtensilsCrossed, Zap } from "lucide-react";
 
 type TransactionCardProps = DetailedTransaction;
 

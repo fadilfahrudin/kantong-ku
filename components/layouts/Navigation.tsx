@@ -52,11 +52,17 @@ const Navigation = () => {
                 <ButtonNavigation className="bg-primary w-15 h-15 shadow-2xl aspect-square -translate-y-10 rounded-full inset-shadow-2xs">
                     <Plus size={36} className='text-primary-foreground' />
                 </ButtonNavigation>
-                <ButtonNavigation>
+                <ButtonNavigation
+                    onClick={() => route.push('/transactions')}
+                    className={cn(pathName === '/transactions' && 'text-primary')}
+                >
                     <ScrollText size={30} />
                     <span className='text-xs'>Transaction</span>
                 </ButtonNavigation>
-                <ButtonNavigation>
+                <ButtonNavigation
+                    onClick={() => route.push('/reports')}
+                    className={cn(pathName === '/reports' && 'text-primary')}
+                >
                     <ChartNoAxesColumn size={30} />
                     <span className='text-xs'>Report</span>
                 </ButtonNavigation>

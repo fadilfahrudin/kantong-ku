@@ -19,7 +19,7 @@ Aturan:
 - Kembalikan JSON sesuai schema.
 - Jangan membuat field baru.
 - Jika tanggal tidak ditemukan pada input, gunakan tanggal hari ini (${today}).
-- Format tanggal harus DD-MM-YYYY.
+- Format tanggal harus YYYY-MM-DD.
 - Currency default IDR.
 - Amount berupa number.
 - Description singkat.

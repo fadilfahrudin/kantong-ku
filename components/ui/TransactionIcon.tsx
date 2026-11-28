@@ -29,12 +29,12 @@ const IconContainer = ({ children, className, style }: { children: React.ReactNo
   )
 }
 
-export function TransactionIcon({
+export const TransactionIcon = ({
   category,
   iconSize = 16,
   className,
   style,
-}: TransactionIconProps) {
+}: TransactionIconProps) => {
 
   let Icon: LucideIcon
   let iconClassName = "text-white"

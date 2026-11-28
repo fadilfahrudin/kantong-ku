@@ -5,10 +5,10 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { DatePickerInput } from '@/components/ui/DatePicker'
 import { ArrowDown, ArrowRight, ArrowRightLeft, ArrowUp, Banknote, CirclePlus, Ellipsis, Landmark, MoveRight, SendHorizontal, TrendingUp } from 'lucide-react'
 import { ChartBar } from './components/ChartBar'
-import { ExpanseBreakdown } from './components/ExpanseBreakdown'
-import { TransactionIcon } from '@/components/ui/TransactionIcon'
+import { ExpenseBreakdown } from './components/ExpenseBreakdown'
 import { cn } from 'cn'
 import { TransactionCategory } from '@/types/transaction.type'
+import { TransactionIcon } from "@/components/ui/TransactionIcon";
 
 const chartData = [
     { transactionCategory: "food", amount: 275, fill: "var(--chart-1)" },
@@ -166,7 +166,7 @@ export default function Dashboard() {
 
             {/* Expense Breakdown */}
             <section>
-                <ExpanseBreakdown />
+                <ExpenseBreakdown />
             </section>
 
             {/* Recent Transactions */}
@@ -183,7 +183,7 @@ export default function Dashboard() {
                             {chartData.map((item) => {
                                 return (
                                     <li key={item.transactionCategory} className="flex gap-2.5 items-center">
-                                        <TransactionIcon style={{ backgroundColor: item.fill }} className={cn("text-white w-8 h-8")} iconSize={16} category={item.transactionCategory as TransactionCategory} />
+                                        <TransactionIcon style={{ backgroundColor: item.fill }} className="text-white w-8 h-8" category={"electricity"} />
                                         <div className="text-xs">
                                             <span>Indomaret Groceries</span> <br /> <p>GoPay · Today</p>
                                         </div>

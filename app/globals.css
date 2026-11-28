@@ -49,6 +49,11 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Wallet Color */
+  --color-wallet-bank: var(--wallet-bank);
+  --color-wallet-e-wallet: var(--wallet-e-wallet);
+  --color-wallet-cash: var(--wallet-cash);
 }
 
 :root {
@@ -87,6 +92,13 @@
   --sidebar-accent-foreground: oklch(0.218 0.008 223.9);
   --sidebar-border: oklch(0.925 0.005 214.3);
   --sidebar-ring: oklch(0.723 0.014 214.4);
+
+  /* Wallet Color */
+  --wallet-bank: oklch(89.33% 0.12166 169.707 / 0.478);
+  --wallet-e-wallet: oklch(77.375% 0.17106 320.231 / 0.748);
+  --wallet-cash: oklch(96.699% 0.1441 107.138 / 0.626);
+
+  /* Icon Color */
 }
 
 .dark {

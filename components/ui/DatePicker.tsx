@@ -1,10 +1,10 @@
 "use client"
 
-import * as React from "react"
 import { CalendarIcon } from "lucide-react"
+import * as React from "react"
 
 import { Calendar } from "@/components/ui/calendar"
-import { Field, FieldLabel } from "@/components/ui/field"
+import { Field } from "@/components/ui/field"
 import {
     InputGroup,
     InputGroupAddon,
@@ -24,7 +24,7 @@ function formatDate(date: Date | undefined) {
 
     return date.toLocaleDateString("en-US", {
         day: "2-digit",
-        month: "long",
+        month: "short",
         year: "numeric",
     })
 }
@@ -38,9 +38,7 @@ function isValidDate(date: Date | undefined) {
 
 export function DatePickerInput() {
     const [open, setOpen] = React.useState(false)
-    const [date, setDate] = React.useState<Date | undefined>(
-        new Date("2025-06-01")
-    )
+    const [date, setDate] = React.useState<Date | undefined>()
     const [month, setMonth] = React.useState<Date | undefined>(date)
     const [value, setValue] = React.useState(formatDate(date))
 
@@ -50,7 +48,7 @@ export function DatePickerInput() {
                 <InputGroupInput
                     id="date-required"
                     value={value}
-                    placeholder="June 01, 2025"
+                    placeholder={formatDate(new Date)}
                     onChange={(e) => {
                         const date = new Date(e.target.value)
                         setValue(e.target.value)

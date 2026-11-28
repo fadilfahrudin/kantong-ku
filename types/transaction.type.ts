@@ -26,8 +26,8 @@ export interface TransactionBase {
     amount: number;
     transactionDate: string;
     remarks?: string;
+    source?: string;
     createdAt: string;
-    updatedAt: string;
 }
 
 export interface ExpenseTransaction extends TransactionBase {
